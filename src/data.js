@@ -128,6 +128,15 @@ export const projects = [
     github: "https://github.com/KareemKDX/Music-Ecommerce",
   },
   {
+    title: "Bingo Challenge",
+    description:
+      "Bingo Challenge is a digital version of bingo you play with friends. You don't need paper cards, pens or someone keeping track by hand: everyone plays on their own device, and the app handles the cards, marks the squares and checks for a winner. It turns a classic paper game into something quicker and easier to pick up and play.",
+    tags: ["React", "Vercel", "Supabase"],
+    image: import.meta.env.BASE_URL + "/images/bingo.png",
+    visit: "https://dare-bingo.vercel.app/login",
+    github: "https://github.com/KareemKDX/DareBingo",
+  },
+  {
     title: "MusicPlate",
     description:
       "A simplified Spotify-inspired music streaming app built with React, TypeScript, Express and PostgreSQL. Browse songs, log in with JWT, manage playlists and switch subscription plans.",
