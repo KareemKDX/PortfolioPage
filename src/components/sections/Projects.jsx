@@ -14,11 +14,12 @@ function Projects() {
         <div className="project-grid">
           {projects.map((project, index) => {
             const featured = index === 0;
+            const reversed = index % 2 === 1;
             const number = String(index + 1).padStart(2, "0");
 
             return (
               <div
-                className={`project-card${featured ? " project-card--featured" : ""}`}
+                className={`project-card${featured ? " project-card--featured" : ""}${reversed ? " project-card--reverse" : ""}`}
                 key={project.title}
               >
                 <div className="project-image">
